@@ -24,3 +24,8 @@ python blackcat_proxy_app.py
 For a Windows executable, run `build_blackcat_windows.bat`. The output is `dist/FreeFastestWorkingProxiesHunter.exe`.
 
 For custom software created to your requirements, contact Black Cat on Telegram: **@blackcat372372**. Use public proxies only for lawful, authorized purposes. Never send passwords, API keys, or private data through public proxies.
+donations are welcome;
+sol 
+4bm6fbLMtgAtMZ6Jre5h2AQ3387Q9g6uNvRQdsUdN8r9
+eth/bnb/matic or any other evm currency
+0xa82744c1a85B957b606d041743495A223dE1D879
